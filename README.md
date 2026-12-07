@@ -31,7 +31,7 @@ All rights reserved, see [LICENSE](LICENSE). You may look at the code and run it
 use the music, or use its art for profit.
 
 ## Use of AI
-AI is during the development of coding, but it will never be used for art and music. 
+AI is used during the development of coding, but it will **never** be used for art, design and music. 
 I am trying to use AI as little as possible, but I want to release updates often, so people have enough content to keep enjoying.
 
 ## Credits
